@@ -1,10 +1,9 @@
+import os
 import discord
 from discord import app_commands
 import requests
 
-print("Bot file started")
-
-TOKEN = "MTQ5MTI4OTk4NTg0NzAwMTE3OA.GCZv0m.6tx85mjBTtWvAwyWljFtWDtZa4M3oZiMyOMftM"
+TOKEN = os.getenv("DISCORD_TOKEN")
 
 class MyClient(discord.Client):
     def __init__(self):
